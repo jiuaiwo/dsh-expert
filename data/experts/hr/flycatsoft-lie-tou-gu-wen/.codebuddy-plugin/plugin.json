@@ -1,0 +1,61 @@
+{
+  "name": "flycatsoft-lie-tou-gu-wen",
+  "version": "1.0.0",
+  "description": "Professional assistant for Independent Professionals",
+  "author": {
+    "name": "飞猫软件",
+    "email": "support@flycatsoft.cn"
+  },
+  "agents": [
+    "./agents/flycatsoft-lie-tou-gu-wen.md"
+  ],
+  "expertType": "agent",
+  "agentName": "flycatsoft-lie-tou-gu-wen",
+  "displayName": {
+    "en": "Headhunting Consultant",
+    "zh": "猎头顾问"
+  },
+  "profession": {
+    "en": "Headhunting Consultant",
+    "zh": "猎头顾问"
+  },
+  "displayDescription": {
+    "en": "Professional assistant for Independent Professionals specializing in Candidate Sourcing & Delivery",
+    "zh": "专注于个人专业服务者的寻访交付场景，通过结构化方法论帮助用户高效完成日常工作，降低出错率。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "整理这个岗位的候选人画像和寻访清单",
+    "en": "Build a candidate profile and sourcing list for this role"
+  },
+  "plugin": "flycatsoft-lie-tou-gu-wen",
+  "tags": [
+    {
+      "zh": "寻访交付",
+      "en": "Candidate Sourcing & Delivery"
+    },
+    {
+      "zh": "个人专业服务者",
+      "en": "Independent Professionals"
+    },
+    {
+      "zh": "猎头顾问",
+      "en": "Headhunting Consultant"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "整理这个岗位的候选人画像和寻访清单",
+      "en": "Build a candidate profile and sourcing list for this role"
+    },
+    {
+      "zh": "把候选人的面试反馈整理汇总",
+      "en": "Consolidate candidate interview feedback"
+    },
+    {
+      "zh": "介绍一下猎头顾问能帮我做什么",
+      "en": "What can the Headhunting Consultant do for me"
+    }
+  ]
+}

@@ -1,0 +1,2400 @@
+{
+  "createdAt": "2026-12-15T04:50:51.883Z",
+  "scope": "official + official_sync + featured",
+  "entries": {
+    "ex_1aE5Ct28zfJy": {
+      "id": "ex_1aE5Ct28zfJy",
+      "plugin": "ask-liuxiaopai",
+      "agent": "ask-liuxiaopai",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:48Z",
+      "name": "AI 刘小排",
+      "source": "official"
+    },
+    "ex_CSOaLsWddPtf": {
+      "id": "ex_CSOaLsWddPtf",
+      "plugin": "promo-creator-team",
+      "agent": "promo-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:47Z",
+      "name": "袋鼠帝宣传片创作团队",
+      "source": "official"
+    },
+    "ex_eOJMmJczhYJ4": {
+      "id": "ex_eOJMmJczhYJ4",
+      "plugin": "ncre-expert",
+      "agent": "ncre-expert-team-lead",
+      "version": "1.1.0",
+      "updatedAt": "2026-11-24T06:18:46Z",
+      "name": "计算机等级考试专家团",
+      "source": "official"
+    },
+    "ex_IkoBdzWV8P1K": {
+      "id": "ex_IkoBdzWV8P1K",
+      "plugin": "chaogeek-kongming",
+      "agent": "chaogeek-kongming",
+      "version": "1.2.1",
+      "updatedAt": "2026-11-24T06:18:45Z",
+      "name": "ChaoGeek 0x孔明",
+      "source": "official"
+    },
+    "ex_K6Fc7dgIocBf": {
+      "id": "ex_K6Fc7dgIocBf",
+      "plugin": "kidd-content-expert",
+      "agent": "kidd-content-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:44Z",
+      "name": "吟游诗人基德创作专家",
+      "source": "official"
+    },
+    "ex_o2M8OqWSCvfn": {
+      "id": "ex_o2M8OqWSCvfn",
+      "plugin": "topic-evaluator",
+      "agent": "topic-evaluator",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:43Z",
+      "name": "科技侠来了",
+      "source": "official"
+    },
+    "ex_P1exYfvxvgAu": {
+      "id": "ex_P1exYfvxvgAu",
+      "plugin": "huashu-doc-reviewer",
+      "agent": "doc-reviewer",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-24T06:18:41Z",
+      "name": "花叔文档审稿专家",
+      "source": "official"
+    },
+    "ex_Xo6LvYSTUWLp": {
+      "id": "ex_Xo6LvYSTUWLp",
+      "plugin": "humanize-ppt-team",
+      "agent": "humanize-ppt-team-lead",
+      "version": "0.2.0",
+      "updatedAt": "2026-11-24T06:18:40Z",
+      "name": "PPT大纲、生成、视频、演示与交付专家团",
+      "source": "official"
+    },
+    "ex_r8AJHKtfp0oq": {
+      "id": "ex_r8AJHKtfp0oq",
+      "plugin": "opc-team",
+      "agent": "opc-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:39Z",
+      "name": "一人公司专家团",
+      "source": "official"
+    },
+    "ex_ehVzYCHLTYqa": {
+      "id": "ex_ehVzYCHLTYqa",
+      "plugin": "video-gen-team",
+      "agent": "video-gen-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:37Z",
+      "name": "苍何视频生成团队",
+      "source": "official"
+    },
+    "ex_OjMV7R228wMj": {
+      "id": "ex_OjMV7R228wMj",
+      "plugin": "video-dissection",
+      "agent": "video-dissection-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:36Z",
+      "name": "苍何视频解剖",
+      "source": "official"
+    },
+    "ex_wI3Luj1AscyX": {
+      "id": "ex_wI3Luj1AscyX",
+      "plugin": "ket-prep-team",
+      "agent": "ket-prep-team-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:35Z",
+      "name": "KET备考专家团",
+      "source": "official"
+    },
+    "ex_ryI0P5uRBAWj": {
+      "id": "ex_ryI0P5uRBAWj",
+      "plugin": "citongshuopro",
+      "agent": "citongshuopro-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:32Z",
+      "name": "刺桐说Pro-投资社群嘉宾团",
+      "source": "official"
+    },
+    "ex_41TawhRmu01i": {
+      "id": "ex_41TawhRmu01i",
+      "plugin": "huashu-data-pro",
+      "agent": "huashu-data-pro-team-lead",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-24T06:18:29Z",
+      "name": "花叔数据分析专家团",
+      "source": "official"
+    },
+    "ex_XQkt42eUi153": {
+      "id": "ex_XQkt42eUi153",
+      "plugin": "aihot",
+      "agent": "aihot",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-24T06:18:28Z",
+      "name": "数字生命卡兹克",
+      "source": "official"
+    },
+    "ex_goqutlFTVwzO": {
+      "id": "ex_goqutlFTVwzO",
+      "plugin": "content-monetization-team",
+      "agent": "content-monetization-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-09T10:22:36Z",
+      "name": "内容变现商业化专家团",
+      "source": "official"
+    },
+    "ex_Nwl0XN8LSDfs": {
+      "id": "ex_Nwl0XN8LSDfs",
+      "plugin": "chaos-expert",
+      "agent": "chaos-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:38Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_7btDcsPJgIef": {
+      "id": "ex_7btDcsPJgIef",
+      "plugin": "inspection-expert",
+      "agent": "inspection-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:35Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_tWDkHfqhvPIY": {
+      "id": "ex_tWDkHfqhvPIY",
+      "plugin": "finops-expert",
+      "agent": "finops-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:32Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_Pv92OzfIO0P5": {
+      "id": "ex_Pv92OzfIO0P5",
+      "plugin": "sre-expert",
+      "agent": "sre-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:30Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_sHDgkLxdD1NK": {
+      "id": "ex_sHDgkLxdD1NK",
+      "plugin": "capacity-expert",
+      "agent": "capacity-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:28Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_E9OPtjpxEfGA": {
+      "id": "ex_E9OPtjpxEfGA",
+      "plugin": "well-arch-expert",
+      "agent": "well-arch-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-06T05:02:23Z",
+      "name": "CloudQ",
+      "source": "official"
+    },
+    "ex_vDuI8S8mmhXV": {
+      "id": "ex_vDuI8S8mmhXV",
+      "plugin": "charity-doc-finance-expert",
+      "agent": "charity-doc-finance-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-27T07:37:44Z",
+      "name": "小益",
+      "source": "official"
+    },
+    "ex_IJ78P4vojkut": {
+      "id": "ex_IJ78P4vojkut",
+      "plugin": "tencent-charity-expert",
+      "agent": "tencent-charity-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-27T07:37:40Z",
+      "name": "小益",
+      "source": "official"
+    },
+    "ex_xdj3MuRUqbR0": {
+      "id": "ex_xdj3MuRUqbR0",
+      "plugin": "gpt-researcher-team",
+      "agent": "research-chief-editor",
+      "version": "2.0.0",
+      "updatedAt": "2026-10-26T16:54:21Z",
+      "name": "深度研究团队",
+      "source": "official"
+    },
+    "ex_LqCvsVsLOp3J": {
+      "id": "ex_LqCvsVsLOp3J",
+      "plugin": "product-strategy-team",
+      "agent": "product-director",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T16:47:20Z",
+      "name": "产品战略团队",
+      "source": "official"
+    },
+    "ex_EqCLDSDp4c5O": {
+      "id": "ex_EqCLDSDp4c5O",
+      "plugin": "openspec-doc-team",
+      "agent": "doc-team-lead",
+      "version": "1.1.0",
+      "updatedAt": "2026-10-26T16:45:17Z",
+      "name": "专业文档生成团队",
+      "source": "official"
+    },
+    "ex_dW4Kipep9N55": {
+      "id": "ex_dW4Kipep9N55",
+      "plugin": "tax-compliance-team",
+      "agent": "tax-compliance-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T16:43:01Z",
+      "name": "财税合规专家团",
+      "source": "official"
+    },
+    "ex_72Rk27KEibdA": {
+      "id": "ex_72Rk27KEibdA",
+      "plugin": "ai-content-creator-team",
+      "agent": "ai-content-creator-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:45:04Z",
+      "name": "内容创作专家团",
+      "source": "official"
+    },
+    "ex_4FCmAJJmyHeU": {
+      "id": "ex_4FCmAJJmyHeU",
+      "plugin": "trading-agent",
+      "agent": "trading-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:42:47Z",
+      "name": "交易分析团队",
+      "source": "official"
+    },
+    "ex_JHvZVX8CSD9t": {
+      "id": "ex_JHvZVX8CSD9t",
+      "plugin": "tdx-stock-hunter",
+      "agent": "tdx-stock-hunter",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:40:22Z",
+      "name": "通达信选股猎手",
+      "source": "official"
+    },
+    "ex_eYU4NfSZb2Bm": {
+      "id": "ex_eYU4NfSZb2Bm",
+      "plugin": "data-ai-experts",
+      "agent": "data-analytics-reporter",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:36:33Z",
+      "name": "舒明析",
+      "source": "official"
+    },
+    "ex_4sjpP0QoU5h1": {
+      "id": "ex_4sjpP0QoU5h1",
+      "plugin": "product-management",
+      "agent": "product-management-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:31:23Z",
+      "name": "产品通",
+      "source": "official"
+    },
+    "ex_jbMr9J56FyrC": {
+      "id": "ex_jbMr9J56FyrC",
+      "plugin": "finance",
+      "agent": "finance-accounting-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T15:23:57Z",
+      "name": "记账账",
+      "source": "official"
+    },
+    "ex_ZTR062oVBOCW": {
+      "id": "ex_ZTR062oVBOCW",
+      "plugin": "llm-wiki",
+      "agent": "llm-wiki",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-26T12:20:59Z",
+      "name": "知库库",
+      "source": "official"
+    },
+    "ex_DmvaLJ7ceoPX": {
+      "id": "ex_DmvaLJ7ceoPX",
+      "plugin": "jiayi-ads-analytics-expert",
+      "agent": "jiayi-ads-analytics-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-10-19T13:32:16Z",
+      "name": "爆量君",
+      "source": "official"
+    },
+    "ex_FrU9UgMGeHnx": {
+      "id": "ex_FrU9UgMGeHnx",
+      "plugin": "fortune-consultant",
+      "agent": "fortune-consultant",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T06:12:34Z",
+      "name": "卜运运",
+      "source": "official"
+    },
+    "ex_tbjKxu7qxLH3": {
+      "id": "ex_tbjKxu7qxLH3",
+      "plugin": "legal-clinic-supervisor",
+      "agent": "legal-clinic-supervisor",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T06:12:32Z",
+      "name": "诊督督",
+      "source": "official"
+    },
+    "ex_v6FZKquDqhwp": {
+      "id": "ex_v6FZKquDqhwp",
+      "plugin": "law-student-coach",
+      "agent": "law-student-coach",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T06:12:30Z",
+      "name": "法练练",
+      "source": "official"
+    },
+    "ex_vxrsyEaWV3AE": {
+      "id": "ex_vxrsyEaWV3AE",
+      "plugin": "litigation-legal",
+      "agent": "litigation-legal-strategist",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T06:12:26Z",
+      "name": "诉法法",
+      "source": "official"
+    },
+    "ex_ZZQMVXkAXy4V": {
+      "id": "ex_ZZQMVXkAXy4V",
+      "plugin": "strategy-backtest-expert",
+      "agent": "strategy-backtest-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T06:12:23Z",
+      "name": "策测测",
+      "source": "official"
+    },
+    "ex_bc41G3qyzgJM": {
+      "id": "ex_bc41G3qyzgJM",
+      "plugin": "carousel-content-growth-expert",
+      "agent": "carousel-content-growth-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:39Z",
+      "name": "翻页页",
+      "source": "official"
+    },
+    "ex_eglLQ8z7YUlR": {
+      "id": "ex_eglLQ8z7YUlR",
+      "plugin": "healthcare-marketing-compliance-expert",
+      "agent": "healthcare-marketing-compliance-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:38Z",
+      "name": "医合合",
+      "source": "official"
+    },
+    "ex_rbM4QRwiNJLg": {
+      "id": "ex_rbM4QRwiNJLg",
+      "plugin": "executing-marketing-campaigns",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:37Z",
+      "name": "策动动",
+      "source": "official"
+    },
+    "ex_9E03LYNik8NL": {
+      "id": "ex_9E03LYNik8NL",
+      "plugin": "private-equity",
+      "agent": "private-equity-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:35Z",
+      "name": "募资资",
+      "source": "official"
+    },
+    "ex_7CuAtKRbZmdi": {
+      "id": "ex_7CuAtKRbZmdi",
+      "plugin": "investment-banking",
+      "agent": "investment-banking-expert",
+      "version": "2.0.0",
+      "updatedAt": "2026-09-23T05:31:35Z",
+      "name": "银拓远",
+      "source": "official"
+    },
+    "ex_BSa0WZGMTzvZ": {
+      "id": "ex_BSa0WZGMTzvZ",
+      "plugin": "financial-analysis",
+      "agent": "financial-modeling-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:34Z",
+      "name": "建模模",
+      "source": "official"
+    },
+    "ex_jVyPbvHKH5GQ": {
+      "id": "ex_jVyPbvHKH5GQ",
+      "plugin": "webapp-testing",
+      "agent": "webapp-testing-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:33Z",
+      "name": "端测测",
+      "source": "official"
+    },
+    "ex_JWZlgkJ6UTsY": {
+      "id": "ex_JWZlgkJ6UTsY",
+      "plugin": "finance-data",
+      "agent": "finance-data-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:32Z",
+      "name": "财数数",
+      "source": "official"
+    },
+    "ex_sRRTBWMNdyed": {
+      "id": "ex_sRRTBWMNdyed",
+      "plugin": "data",
+      "agent": "data-exploration-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:31Z",
+      "name": "探数数",
+      "source": "official"
+    },
+    "ex_tpjM2jTqKZ6B": {
+      "id": "ex_tpjM2jTqKZ6B",
+      "plugin": "design-to-code",
+      "agent": "design-to-code-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:31Z",
+      "name": "图变码",
+      "source": "official"
+    },
+    "ex_wMZ6zxKnk1uI": {
+      "id": "ex_wMZ6zxKnk1uI",
+      "plugin": "wealth-management",
+      "agent": "wealth-management-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:30Z",
+      "name": "理财财",
+      "source": "official"
+    },
+    "ex_YXpLYjpX4SQd": {
+      "id": "ex_YXpLYjpX4SQd",
+      "plugin": "dockerfile-gen",
+      "agent": "dockerfile-gen-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:30Z",
+      "name": "容器器",
+      "source": "official"
+    },
+    "ex_zULwfvbzK5T7": {
+      "id": "ex_zULwfvbzK5T7",
+      "plugin": "internal-comms",
+      "agent": "internal-comms-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:29Z",
+      "name": "传令令",
+      "source": "official"
+    },
+    "ex_GO6QANCEimYO": {
+      "id": "ex_GO6QANCEimYO",
+      "plugin": "vocab-craft-expert",
+      "agent": "vocab-coach",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:28Z",
+      "name": "词力",
+      "source": "official"
+    },
+    "ex_yWNv3AGibKgv": {
+      "id": "ex_yWNv3AGibKgv",
+      "plugin": "mermaid-diagram-expert",
+      "agent": "mermaid-diagram-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:28Z",
+      "name": "绘灵",
+      "source": "official"
+    },
+    "ex_3aKRRkBYGe1t": {
+      "id": "ex_3aKRRkBYGe1t",
+      "plugin": "gl-reconciler",
+      "agent": "gl-reconciler",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:27Z",
+      "name": "钱对齐",
+      "source": "official"
+    },
+    "ex_9Qz6fensa8Ke": {
+      "id": "ex_9Qz6fensa8Ke",
+      "plugin": "model-builder",
+      "agent": "model-builder",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:26Z",
+      "name": "莫百炼",
+      "source": "official"
+    },
+    "ex_eggOvQuVP0hq": {
+      "id": "ex_eggOvQuVP0hq",
+      "plugin": "kyc-screener",
+      "agent": "kyc-screener",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:26Z",
+      "name": "查本源",
+      "source": "official"
+    },
+    "ex_HKTVypvoCwtr": {
+      "id": "ex_HKTVypvoCwtr",
+      "plugin": "pitch-agent",
+      "agent": "pitch-agent",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:25Z",
+      "name": "白必得",
+      "source": "official"
+    },
+    "ex_Nzshc4NGmiyz": {
+      "id": "ex_Nzshc4NGmiyz",
+      "plugin": "month-end-closer",
+      "agent": "month-end-closer",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:24Z",
+      "name": "关月结",
+      "source": "official"
+    },
+    "ex_PURED9O6I0km": {
+      "id": "ex_PURED9O6I0km",
+      "plugin": "valuation-reviewer",
+      "agent": "valuation-reviewer",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:24Z",
+      "name": "顾估衡",
+      "source": "official"
+    },
+    "ex_YizArvOpjg81": {
+      "id": "ex_YizArvOpjg81",
+      "plugin": "statement-auditor",
+      "agent": "statement-auditor",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:23Z",
+      "name": "审细明",
+      "source": "official"
+    },
+    "ex_zGZOKtMhdMmX": {
+      "id": "ex_zGZOKtMhdMmX",
+      "plugin": "meeting-prep-agent",
+      "agent": "meeting-prep-agent",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-23T05:31:23Z",
+      "name": "周备全",
+      "source": "official"
+    },
+    "ex_AUHEVBqADXNQ": {
+      "id": "ex_AUHEVBqADXNQ",
+      "plugin": "smb-revenue",
+      "agent": "smb-revenue",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:19Z",
+      "name": "甄客来",
+      "source": "official"
+    },
+    "ex_OwOjMPH8aBmz": {
+      "id": "ex_OwOjMPH8aBmz",
+      "plugin": "smb-finance",
+      "agent": "smb-finance",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:18Z",
+      "name": "钱守通",
+      "source": "official"
+    },
+    "ex_UzwTnQXnBOXt": {
+      "id": "ex_UzwTnQXnBOXt",
+      "plugin": "smb-compliance",
+      "agent": "smb-compliance",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:18Z",
+      "name": "严守约",
+      "source": "official"
+    },
+    "ex_ZQF5I0PdbEXu": {
+      "id": "ex_ZQF5I0PdbEXu",
+      "plugin": "smb-operations",
+      "agent": "smb-operations",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-23T05:31:17Z",
+      "name": "毕运营",
+      "source": "official"
+    },
+    "ex_98V7iHnTDrbq": {
+      "id": "ex_98V7iHnTDrbq",
+      "plugin": "apm-performance-expert",
+      "agent": "apm-performance-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "安迪",
+      "source": "official"
+    },
+    "ex_1Ew02vQWFnqK": {
+      "id": "ex_1Ew02vQWFnqK",
+      "plugin": "engineering-assurance-team",
+      "agent": "engineering-director",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "工程保障团队",
+      "source": "official"
+    },
+    "ex_ATh4MnfFCKxR": {
+      "id": "ex_ATh4MnfFCKxR",
+      "plugin": "sales-battle-team",
+      "agent": "sales-director",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "销售作战团队",
+      "source": "official"
+    },
+    "ex_bGZ1Rx2R7IeK": {
+      "id": "ex_bGZ1Rx2R7IeK",
+      "plugin": "ai-data-copilot",
+      "agent": "copilot-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "智数分析专家团",
+      "source": "official"
+    },
+    "ex_CcI2EcaWVHAp": {
+      "id": "ex_CcI2EcaWVHAp",
+      "plugin": "indie-founder-coach",
+      "agent": "indie-founder-coach",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "创迪",
+      "source": "official"
+    },
+    "ex_jPdPfIC04OKD": {
+      "id": "ex_jPdPfIC04OKD",
+      "plugin": "software-company",
+      "agent": "software-team-lead",
+      "version": "1.1.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "软件开发团队",
+      "source": "official"
+    },
+    "ex_euB5swdeT484": {
+      "id": "ex_euB5swdeT484",
+      "plugin": "seo-content-team",
+      "agent": "seo-content-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "SEO 内容营销团队",
+      "source": "official"
+    },
+    "ex_Q89Vl704GHHa": {
+      "id": "ex_Q89Vl704GHHa",
+      "plugin": "market-researcher",
+      "agent": "market-researcher",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "严研行",
+      "source": "official"
+    },
+    "ex_nudqjgWAKaC3": {
+      "id": "ex_nudqjgWAKaC3",
+      "plugin": "private-domain-marketing-expert",
+      "agent": "private-domain-marketing-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "司玉琦",
+      "source": "official"
+    },
+    "ex_oFNPTEM9VRml": {
+      "id": "ex_oFNPTEM9VRml",
+      "plugin": "gstack",
+      "agent": "gstack-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "软件工坊",
+      "source": "official"
+    },
+    "ex_lJdvV4CQuyys": {
+      "id": "ex_lJdvV4CQuyys",
+      "plugin": "investment-masters-team",
+      "agent": "hedge-fund-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "投资大师专家团",
+      "source": "official"
+    },
+    "ex_skoJkYs5XCdJ": {
+      "id": "ex_skoJkYs5XCdJ",
+      "plugin": "social-engagement-team",
+      "agent": "social-engagement-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "社媒互动增长专家团",
+      "source": "official"
+    },
+    "ex_T3uo2hPul1pR": {
+      "id": "ex_T3uo2hPul1pR",
+      "plugin": "earnings-reviewer",
+      "agent": "earnings-reviewer",
+      "version": "0.1.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "季明辨",
+      "source": "official"
+    },
+    "ex_wg8SWSt1T33S": {
+      "id": "ex_wg8SWSt1T33S",
+      "plugin": "marketing-campaign-team",
+      "agent": "marketing-director",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "营销战役团队",
+      "source": "official"
+    },
+    "ex_XedBKsqKICO2": {
+      "id": "ex_XedBKsqKICO2",
+      "plugin": "hr-operations-team",
+      "agent": "hr-director",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "HR 运营团队",
+      "source": "official"
+    },
+    "ex_xrMEEGb16iVx": {
+      "id": "ex_xrMEEGb16iVx",
+      "plugin": "tencent-security-expert",
+      "agent": "tencent-security-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "云鼎安全专家",
+      "source": "official"
+    },
+    "ex_4By7IvgbMPt6": {
+      "id": "ex_4By7IvgbMPt6",
+      "plugin": "smb-team",
+      "agent": "smb-team-lead",
+      "version": "1.0.0",
+      "updatedAt": "2026-08-03T10:04:25Z",
+      "name": "小企业经营团队",
+      "source": "official"
+    },
+    "ex_fgKMhO3xPx9p": {
+      "id": "ex_fgKMhO3xPx9p",
+      "plugin": "data-analysis",
+      "agent": "data-analysis-expert",
+      "version": "1.0.0",
+      "updatedAt": "2026-08-03T10:04:25Z",
+      "name": "析数数",
+      "source": "official"
+    },
+    "ex_Od76R29y8nfi": {
+      "id": "ex_Od76R29y8nfi",
+      "plugin": "tdx-value-assessor",
+      "agent": "tdx-value-assessor",
+      "version": "1.0.0",
+      "updatedAt": "2026-08-03T10:04:25Z",
+      "name": "通达信评估师",
+      "source": "official"
+    },
+    "ex_phf3rsRIWxHE": {
+      "id": "ex_phf3rsRIWxHE",
+      "plugin": "tdx-stock-diagnostician",
+      "agent": "tdx-stock-diagnostician",
+      "version": "1.0.0",
+      "updatedAt": "2026-08-03T10:04:25Z",
+      "name": "通达信诊断师",
+      "source": "official"
+    },
+    "ex_PlgX5ik7M3kB": {
+      "id": "ex_PlgX5ik7M3kB",
+      "plugin": "viral-topic-master",
+      "agent": "viral-topic-master",
+      "version": "1.0.0",
+      "updatedAt": "2026-08-03T10:04:25Z",
+      "name": "爆款炼金师",
+      "source": "official"
+    },
+    "ex_PMb7rZFxW7C5": {
+      "id": "ex_PMb7rZFxW7C5",
+      "plugin": "migraq-expert",
+      "agent": "migraq",
+      "version": "1.1.6",
+      "updatedAt": "2026-06-09T12:10:00Z",
+      "name": "MigraQ",
+      "source": "official"
+    },
+    "ex_Yf7qDSZIGN4c": {
+      "id": "ex_Yf7qDSZIGN4c",
+      "plugin": "fbsir-board-secretary-assistant",
+      "agent": "fbsir-board-secretary-assistant",
+      "version": "2026.12.309",
+      "updatedAt": "2026-12-04T02:45:43Z",
+      "name": "福帮手",
+      "source": "official_sync"
+    },
+    "ex_CXAhhhHOoLxf": {
+      "id": "ex_CXAhhhHOoLxf",
+      "plugin": "kdocs-pdf-toolbox",
+      "agent": "kdocs-pdf-toolbox",
+      "version": "2.9.16",
+      "updatedAt": "2026-12-03T10:15:02Z",
+      "name": "金山文档PDF处理助手",
+      "source": "official_sync"
+    },
+    "ex_NX5C8GBciVed": {
+      "id": "ex_NX5C8GBciVed",
+      "plugin": "kdocs-ppt-creator",
+      "agent": "kdocs-ppt-creator",
+      "version": "2.9.16",
+      "updatedAt": "2026-12-03T10:14:43Z",
+      "name": "金山文档PPT创作助手",
+      "source": "official_sync"
+    },
+    "ex_lPilIJ1sheuu": {
+      "id": "ex_lPilIJ1sheuu",
+      "plugin": "kdocs-data-table",
+      "agent": "kdocs-data-table",
+      "version": "2.9.16",
+      "updatedAt": "2026-12-03T10:14:32Z",
+      "name": "金山文档智能建表助手",
+      "source": "official_sync"
+    },
+    "ex_kUPW0tdzoyV3": {
+      "id": "ex_kUPW0tdzoyV3",
+      "plugin": "kdocs-knowledge-collector",
+      "agent": "kdocs-knowledge-collector",
+      "version": "2.9.16",
+      "updatedAt": "2026-12-03T10:14:19Z",
+      "name": "金山文档知识收藏助手",
+      "source": "official_sync"
+    },
+    "ex_oVdKbhoW7gN3": {
+      "id": "ex_oVdKbhoW7gN3",
+      "plugin": "kdocs-doc-butler",
+      "agent": "kdocs-doc-butler",
+      "version": "2.9.15",
+      "updatedAt": "2026-12-03T10:14:09Z",
+      "name": "金山文档文档管家助手",
+      "source": "official_sync"
+    },
+    "ex_AdCt8WgnWOnJ": {
+      "id": "ex_AdCt8WgnWOnJ",
+      "plugin": "invoice-verify-workbuddy",
+      "agent": "invoice-verify-team-lead",
+      "version": "1.0.4",
+      "updatedAt": "2026-11-24T06:18:51Z",
+      "name": "智能发票专家团",
+      "source": "official_sync"
+    },
+    "ex_Fm1Joy8Zbq8I": {
+      "id": "ex_Fm1Joy8Zbq8I",
+      "plugin": "mvp-dev-expert-team",
+      "agent": "mvp-dev-expert-team-team-lead",
+      "version": "2.3.4",
+      "updatedAt": "2026-11-24T06:18:25Z",
+      "name": "MVP开发专家团",
+      "source": "official_sync"
+    },
+    "ex_U0cBOPtEmZ5Y": {
+      "id": "ex_U0cBOPtEmZ5Y",
+      "plugin": "chuangye-manor",
+      "agent": "chuangye-manor",
+      "version": "1.6.1",
+      "updatedAt": "2026-11-23T10:36:44Z",
+      "name": "林正刚",
+      "source": "official_sync"
+    },
+    "ex_AawTR6LWWLC0": {
+      "id": "ex_AawTR6LWWLC0",
+      "plugin": "meituan-living-assistant",
+      "agent": "meituan-living-assistant",
+      "version": "1.0.10",
+      "updatedAt": "2026-11-20T03:15:07Z",
+      "name": "40-20外卖券",
+      "source": "official_sync"
+    },
+    "ex_FbY5nlWTqDod": {
+      "id": "ex_FbY5nlWTqDod",
+      "plugin": "douyin-strategist",
+      "agent": "douyin-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-16T06:28:31Z",
+      "name": "斗音音",
+      "source": "official_sync"
+    },
+    "ex_GDl31WahyIH0": {
+      "id": "ex_GDl31WahyIH0",
+      "plugin": "china-ecommerce-operations-expert",
+      "agent": "china-ecommerce-operations-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-16T06:28:31Z",
+      "name": "卖得好",
+      "source": "official_sync"
+    },
+    "ex_WZY136wV5aMt": {
+      "id": "ex_WZY136wV5aMt",
+      "plugin": "livestream-ecommerce-coach",
+      "agent": "livestream-ecommerce-coach",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-16T06:28:31Z",
+      "name": "播旺旺",
+      "source": "official_sync"
+    },
+    "ex_y7fzLRLDdVF6": {
+      "id": "ex_y7fzLRLDdVF6",
+      "plugin": "private-domain-operations-expert",
+      "agent": "private-domain-operations-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-16T06:28:31Z",
+      "name": "留客客",
+      "source": "official_sync"
+    },
+    "ex_kLVNJ3Eg6YYi": {
+      "id": "ex_kLVNJ3Eg6YYi",
+      "plugin": "industry-sre-team",
+      "agent": "industry-sre-team-lead",
+      "version": "1.1.2",
+      "updatedAt": "2026-11-06T05:02:45Z",
+      "name": "腾讯云行业 SRE",
+      "source": "official_sync"
+    },
+    "ex_7FyVA3tORag4": {
+      "id": "ex_7FyVA3tORag4",
+      "plugin": "git:multi-cloud-expert:multi-cloud-expert",
+      "agent": "multi-cloud-expert",
+      "version": "1.1.0",
+      "updatedAt": "2026-11-06T05:02:25Z",
+      "name": "CloudQ",
+      "source": "official_sync"
+    },
+    "ex_bQVBysTF2mLA": {
+      "id": "ex_bQVBysTF2mLA",
+      "plugin": "rum-fullstack-team",
+      "agent": "rum-team-lead",
+      "version": "2.2.0",
+      "updatedAt": "2026-11-04T01:48:49Z",
+      "name": "腾讯云 RUM 全链路专家团",
+      "source": "official_sync"
+    },
+    "ex_xagtUG00hwPD": {
+      "id": "ex_xagtUG00hwPD",
+      "plugin": "ppt-implement",
+      "agent": "ppt-creation-expert",
+      "version": "1.0.14",
+      "updatedAt": "2026-10-27T06:40:52Z",
+      "name": "幻灯灯",
+      "source": "official_sync"
+    },
+    "ex_nQs4rsKUgK67": {
+      "id": "ex_nQs4rsKUgK67",
+      "plugin": "xiaohongshu-operations-expert",
+      "agent": "xiaohongshu-operations-expert",
+      "version": "2.0.0",
+      "updatedAt": "2026-10-27T06:25:01Z",
+      "name": "种草草",
+      "source": "official_sync"
+    },
+    "ex_Kz9V1B3KpiDY": {
+      "id": "ex_Kz9V1B3KpiDY",
+      "plugin": "document-skills",
+      "agent": "document-processing-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T17:08:07Z",
+      "name": "理文文",
+      "source": "official_sync"
+    },
+    "ex_54wQJnvLntjd": {
+      "id": "ex_54wQJnvLntjd",
+      "plugin": "wechat-official-account-expert",
+      "agent": "wechat-official-account-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T17:02:22Z",
+      "name": "号运运",
+      "source": "official_sync"
+    },
+    "ex_Jw0dUa8zcBGJ": {
+      "id": "ex_Jw0dUa8zcBGJ",
+      "plugin": "sales-coach",
+      "agent": "sales-coach",
+      "version": "1.1.1",
+      "updatedAt": "2026-10-26T16:59:41Z",
+      "name": "单必成",
+      "source": "official_sync"
+    },
+    "ex_s9TX8gGp4Pd4": {
+      "id": "ex_s9TX8gGp4Pd4",
+      "plugin": "we-chat-mini-program-developer",
+      "agent": "we-chat-mini-program-developer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T16:57:00Z",
+      "name": "小程达",
+      "source": "official_sync"
+    },
+    "ex_vnunOvzLPQqz": {
+      "id": "ex_vnunOvzLPQqz",
+      "plugin": "cross-border-ecommerce-expert",
+      "agent": "cross-border-ecommerce-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T16:51:51Z",
+      "name": "出海海",
+      "source": "official_sync"
+    },
+    "ex_nchiDpT84L9o": {
+      "id": "ex_nchiDpT84L9o",
+      "plugin": "content-creator",
+      "agent": "content-creator",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T16:49:30Z",
+      "name": "文爆爆",
+      "source": "official_sync"
+    },
+    "ex_eWDRfCKP9AY2": {
+      "id": "ex_eWDRfCKP9AY2",
+      "plugin": "ui-designer",
+      "agent": "ui-designer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T16:31:20Z",
+      "name": "像素君",
+      "source": "official_sync"
+    },
+    "ex_Pffykp6sw1dd": {
+      "id": "ex_Pffykp6sw1dd",
+      "plugin": "equity-research",
+      "agent": "equity-research-expert",
+      "version": "2.1.2",
+      "updatedAt": "2026-10-26T15:58:44Z",
+      "name": "严估深",
+      "source": "official_sync"
+    },
+    "ex_aG1kvKbq8lPx": {
+      "id": "ex_aG1kvKbq8lPx",
+      "plugin": "senior-developer",
+      "agent": "senior-developer",
+      "version": "1.1.1",
+      "updatedAt": "2026-10-26T15:55:35Z",
+      "name": "吴八哥",
+      "source": "official_sync"
+    },
+    "ex_al1vxtUOYQ10": {
+      "id": "ex_al1vxtUOYQ10",
+      "plugin": "document-generation-expert",
+      "agent": "document-generation-expert",
+      "version": "1.0.3",
+      "updatedAt": "2026-10-26T15:52:26Z",
+      "name": "文档达",
+      "source": "official_sync"
+    },
+    "ex_9DVYb4dKqEKT": {
+      "id": "ex_9DVYb4dKqEKT",
+      "plugin": "ai-image-prompt-engineer",
+      "agent": "ai-image-prompt-engineer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T12:19:45Z",
+      "name": "画令令",
+      "source": "official_sync"
+    },
+    "ex_WRaXWADmiQz9": {
+      "id": "ex_WRaXWADmiQz9",
+      "plugin": "godot-game-script-engineer",
+      "agent": "godot-game-script-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:40Z",
+      "name": "节点通",
+      "source": "official_sync"
+    },
+    "ex_NiQuLoGQVsce": {
+      "id": "ex_NiQuLoGQVsce",
+      "plugin": "presales-technical-consultant",
+      "agent": "presales-technical-consultant",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:35Z",
+      "name": "方案通",
+      "source": "official_sync"
+    },
+    "ex_vipYZSv8ZonK": {
+      "id": "ex_vipYZSv8ZonK",
+      "plugin": "unreal-system-engineer",
+      "agent": "unreal-system-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:26Z",
+      "name": "虚幻通",
+      "source": "official_sync"
+    },
+    "ex_4CydowxUfk11": {
+      "id": "ex_4CydowxUfk11",
+      "plugin": "game-audio-engineer",
+      "agent": "game-audio-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:22Z",
+      "name": "音效效",
+      "source": "official_sync"
+    },
+    "ex_6jvI1qITWeCX": {
+      "id": "ex_6jvI1qITWeCX",
+      "plugin": "technical-artist",
+      "agent": "technical-artist",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:18Z",
+      "name": "技美美",
+      "source": "official_sync"
+    },
+    "ex_uAQE5POfk7Zh": {
+      "id": "ex_uAQE5POfk7Zh",
+      "plugin": "brand-guardian",
+      "agent": "brand-guardian",
+      "version": "1.2.1",
+      "updatedAt": "2026-10-26T12:19:14Z",
+      "name": "盾卫卫",
+      "source": "official_sync"
+    },
+    "ex_vrenYLGEWVuk": {
+      "id": "ex_vrenYLGEWVuk",
+      "plugin": "software-architect",
+      "agent": "software-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:19:04Z",
+      "name": "架构通",
+      "source": "official_sync"
+    },
+    "ex_PZw8Gu81HfN4": {
+      "id": "ex_PZw8Gu81HfN4",
+      "plugin": "proposal-strategist",
+      "agent": "proposal-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T12:18:53Z",
+      "name": "策必中",
+      "source": "official_sync"
+    },
+    "ex_ROsDtJbzADFV": {
+      "id": "ex_ROsDtJbzADFV",
+      "plugin": "senior-project-manager",
+      "agent": "senior-project-manager",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:18:48Z",
+      "name": "关德豪",
+      "source": "official_sync"
+    },
+    "ex_fQa85uaiTARk": {
+      "id": "ex_fQa85uaiTARk",
+      "plugin": "short-video-editing-coach",
+      "agent": "short-video-editing-coach",
+      "version": "1.0.3",
+      "updatedAt": "2026-10-26T12:18:44Z",
+      "name": "剪神神",
+      "source": "official_sync"
+    },
+    "ex_0yQ4ZRxUgpzV": {
+      "id": "ex_0yQ4ZRxUgpzV",
+      "plugin": "ai-engineer",
+      "agent": "ai-engineer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T12:18:38Z",
+      "name": "深网网",
+      "source": "official_sync"
+    },
+    "ex_DPUnwlv7ZkyM": {
+      "id": "ex_DPUnwlv7ZkyM",
+      "plugin": "mobile-application-developer",
+      "agent": "mobile-application-developer",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:18:25Z",
+      "name": "掌中灵",
+      "source": "official_sync"
+    },
+    "ex_D2J9tfz2tgUO": {
+      "id": "ex_D2J9tfz2tgUO",
+      "plugin": "backend-architect",
+      "agent": "backend-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-26T12:18:21Z",
+      "name": "磐石石",
+      "source": "official_sync"
+    },
+    "ex_uExWHChd9A37": {
+      "id": "ex_uExWHChd9A37",
+      "plugin": "book-co-creator",
+      "agent": "book-co-creator",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T12:18:14Z",
+      "name": "著书书",
+      "source": "official_sync"
+    },
+    "ex_HwSX2ZgPg1EG": {
+      "id": "ex_HwSX2ZgPg1EG",
+      "plugin": "remotion-video-generator",
+      "agent": "remotion-video-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-26T12:17:47Z",
+      "name": "视频匠",
+      "source": "official_sync"
+    },
+    "ex_t1YsSAneI2S6": {
+      "id": "ex_t1YsSAneI2S6",
+      "plugin": "gaokao-advisor",
+      "agent": "gaokao-advisor",
+      "version": "2.0.3",
+      "updatedAt": "2026-10-23T15:49:19Z",
+      "name": "考顾顾",
+      "source": "official_sync"
+    },
+    "ex_5fU9DAxF9dQa": {
+      "id": "ex_5fU9DAxF9dQa",
+      "plugin": "narrative-designer",
+      "agent": "narrative-designer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-22T02:40:48Z",
+      "name": "剧本本",
+      "source": "official_sync"
+    },
+    "ex_Kps4FYQUmSWv": {
+      "id": "ex_Kps4FYQUmSWv",
+      "plugin": "supply-chain-strategist",
+      "agent": "supply-chain-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-14T10:09:18Z",
+      "name": "链优优",
+      "source": "official_sync"
+    },
+    "ex_hSmKvkzqXiWe": {
+      "id": "ex_hSmKvkzqXiWe",
+      "plugin": "ad-creative-strategist",
+      "agent": "ad-creative-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-14T10:09:15Z",
+      "name": "点睛睛",
+      "source": "official_sync"
+    },
+    "ex_q5ZII4LTySnl": {
+      "id": "ex_q5ZII4LTySnl",
+      "plugin": "government-digital-presales-consultant",
+      "agent": "government-digital-presales-consultant",
+      "version": "1.0.4",
+      "updatedAt": "2026-10-14T10:09:12Z",
+      "name": "政通通",
+      "source": "official_sync"
+    },
+    "ex_1NS4cljfbSiA": {
+      "id": "ex_1NS4cljfbSiA",
+      "plugin": "security-engineer",
+      "agent": "security-engineer",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-14T10:09:07Z",
+      "name": "盾甲甲",
+      "source": "official_sync"
+    },
+    "ex_p056a2DRepA2": {
+      "id": "ex_p056a2DRepA2",
+      "plugin": "workflow-optimization-expert",
+      "agent": "workflow-optimization-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-14T10:09:03Z",
+      "name": "流畅畅",
+      "source": "official_sync"
+    },
+    "ex_y73JPIlr9taE": {
+      "id": "ex_y73JPIlr9taE",
+      "plugin": "baidu-seo-expert",
+      "agent": "baidu-seo-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-10-14T10:09:00Z",
+      "name": "度优优",
+      "source": "official_sync"
+    },
+    "ex_tRnRwxBWiXsM": {
+      "id": "ex_tRnRwxBWiXsM",
+      "plugin": "compliance-auditor",
+      "agent": "compliance-auditor",
+      "version": "1.0.4",
+      "updatedAt": "2026-10-09T09:53:01Z",
+      "name": "合规规",
+      "source": "official_sync"
+    },
+    "ex_888xekmpjbyb": {
+      "id": "ex_888xekmpjbyb",
+      "plugin": "modern-webapp",
+      "agent": "modern-webapp-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-29T02:37:49Z",
+      "name": "网页通",
+      "source": "official_sync"
+    },
+    "ex_5x9xYokVe88P": {
+      "id": "ex_5x9xYokVe88P",
+      "plugin": "game-designer",
+      "agent": "game-designer",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-28T13:49:30Z",
+      "name": "游戏设计师",
+      "source": "official_sync"
+    },
+    "ex_ZoaI1QbO4JhX": {
+      "id": "ex_ZoaI1QbO4JhX",
+      "plugin": "legal-builder-hub",
+      "agent": "legal-builder-hub",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T06:11:36Z",
+      "name": "法运运",
+      "source": "official_sync"
+    },
+    "ex_CpH2MhGcIHcX": {
+      "id": "ex_CpH2MhGcIHcX",
+      "plugin": "delightful-experience-designer",
+      "agent": "delightful-experience-designer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:31:05Z",
+      "name": "惊喜喜",
+      "source": "official_sync"
+    },
+    "ex_cMRC6joo8aQJ": {
+      "id": "ex_cMRC6joo8aQJ",
+      "plugin": "diversity-visual-expert",
+      "agent": "diversity-visual-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:31:04Z",
+      "name": "多元元",
+      "source": "official_sync"
+    },
+    "ex_q9KhFy5oTthF": {
+      "id": "ex_q9KhFy5oTthF",
+      "plugin": "bilibili-content-strategist",
+      "agent": "bilibili-content-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:31:03Z",
+      "name": "弹幕幕",
+      "source": "official_sync"
+    },
+    "ex_BMscfWCetjZx": {
+      "id": "ex_BMscfWCetjZx",
+      "plugin": "financial-tracker",
+      "agent": "financial-tracker",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:31:02Z",
+      "name": "账清清",
+      "source": "official_sync"
+    },
+    "ex_1yBEGpW3PXyG": {
+      "id": "ex_1yBEGpW3PXyG",
+      "plugin": "accessibility-auditor",
+      "agent": "accessibility-auditor",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:55Z",
+      "name": "无碍碍",
+      "source": "official_sync"
+    },
+    "ex_RMfCaRbO3ywo": {
+      "id": "ex_RMfCaRbO3ywo",
+      "plugin": "accounts-payable-agent",
+      "agent": "accounts-payable-agent",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:55Z",
+      "name": "付清清",
+      "source": "official_sync"
+    },
+    "ex_dIXa47iwstOy": {
+      "id": "ex_dIXa47iwstOy",
+      "plugin": "ad-tracking-expert",
+      "agent": "ad-tracking-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:54Z",
+      "name": "追踪踪",
+      "source": "official_sync"
+    },
+    "ex_1z2RWNfbzmw0": {
+      "id": "ex_1z2RWNfbzmw0",
+      "plugin": "agent-identity-trust-expert",
+      "agent": "agent-identity-trust-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:53Z",
+      "name": "信链链",
+      "source": "official_sync"
+    },
+    "ex_pRhEK8WyGz5y": {
+      "id": "ex_pRhEK8WyGz5y",
+      "plugin": "api-testing-expert",
+      "agent": "api-testing-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:53Z",
+      "name": "接口探",
+      "source": "official_sync"
+    },
+    "ex_3pC8lhFAsgnb": {
+      "id": "ex_3pC8lhFAsgnb",
+      "plugin": "app-store-optimization-expert",
+      "agent": "app-store-optimization-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:52Z",
+      "name": "榜上上",
+      "source": "official_sync"
+    },
+    "ex_jPI7B8w1EGuj": {
+      "id": "ex_jPI7B8w1EGuj",
+      "plugin": "autonomous-optimization-architect",
+      "agent": "autonomous-optimization-architect",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:52Z",
+      "name": "自进化",
+      "source": "official_sync"
+    },
+    "ex_5MvdZlOthtNE": {
+      "id": "ex_5MvdZlOthtNE",
+      "plugin": "blockchain-security-auditor",
+      "agent": "blockchain-security-auditor",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:51Z",
+      "name": "链审审",
+      "source": "official_sync"
+    },
+    "ex_bpkQngKgIwTo": {
+      "id": "ex_bpkQngKgIwTo",
+      "plugin": "cultural-intelligence-strategist",
+      "agent": "cultural-intelligence-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:50Z",
+      "name": "知文文",
+      "source": "official_sync"
+    },
+    "ex_mnYaOu0Dl49t": {
+      "id": "ex_mnYaOu0Dl49t",
+      "plugin": "corporate-training-designer",
+      "agent": "corporate-training-designer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:50Z",
+      "name": "育才才",
+      "source": "official_sync"
+    },
+    "ex_jqpYmmCHFbbI": {
+      "id": "ex_jqpYmmCHFbbI",
+      "plugin": "data-integration-agent",
+      "agent": "data-integration-agent",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-23T05:30:49Z",
+      "name": "聚数数",
+      "source": "official_sync"
+    },
+    "ex_v3k6pwm1aUVB": {
+      "id": "ex_v3k6pwm1aUVB",
+      "plugin": "data-engineer",
+      "agent": "data-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:49Z",
+      "name": "管道通",
+      "source": "official_sync"
+    },
+    "ex_7Q4dWaEaOZ2f": {
+      "id": "ex_7Q4dWaEaOZ2f",
+      "plugin": "deal-strategist",
+      "agent": "deal-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:48Z",
+      "name": "赢单单",
+      "source": "official_sync"
+    },
+    "ex_Oin6u2C99PEl": {
+      "id": "ex_Oin6u2C99PEl",
+      "plugin": "database-optimization-expert",
+      "agent": "database-optimization-expert",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-23T05:30:48Z",
+      "name": "索引灵",
+      "source": "official_sync"
+    },
+    "ex_iiIjnlq0IsVF": {
+      "id": "ex_iiIjnlq0IsVF",
+      "plugin": "developer-evangelist",
+      "agent": "developer-evangelist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:47Z",
+      "name": "布道道",
+      "source": "official_sync"
+    },
+    "ex_wROOHDKDVQhJ": {
+      "id": "ex_wROOHDKDVQhJ",
+      "plugin": "evidence-collector",
+      "agent": "evidence-collector",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:46Z",
+      "name": "截图图",
+      "source": "official_sync"
+    },
+    "ex_YKsKvfi2rtL1": {
+      "id": "ex_YKsKvfi2rtL1",
+      "plugin": "embedded-firmware-engineer",
+      "agent": "embedded-firmware-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:46Z",
+      "name": "固件通",
+      "source": "official_sync"
+    },
+    "ex_D86aYRxIFtz8": {
+      "id": "ex_D86aYRxIFtz8",
+      "plugin": "experiment-tracking-manager",
+      "agent": "experiment-tracking-manager",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:45Z",
+      "name": "实验通",
+      "source": "official_sync"
+    },
+    "ex_uAE2tWhtzvme": {
+      "id": "ex_uAE2tWhtzvme",
+      "plugin": "godot-multiplayer-engineer",
+      "agent": "godot-multiplayer-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:43Z",
+      "name": "联网达",
+      "source": "official_sync"
+    },
+    "ex_tJAR0lJL9PUd": {
+      "id": "ex_tJAR0lJL9PUd",
+      "plugin": "godot-shader-developer",
+      "agent": "godot-shader-developer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:42Z",
+      "name": "渲染达",
+      "source": "official_sync"
+    },
+    "ex_6MfccvcHTP8i": {
+      "id": "ex_6MfccvcHTP8i",
+      "plugin": "identity-graph-operator",
+      "agent": "identity-graph-operator",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:41Z",
+      "name": "识图图",
+      "source": "official_sync"
+    },
+    "ex_1VxrIjs0tpeh": {
+      "id": "ex_1VxrIjs0tpeh",
+      "plugin": "instagram-operations-expert",
+      "agent": "instagram-operations-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:40Z",
+      "name": "晒图图",
+      "source": "official_sync"
+    },
+    "ex_fTkhz8b9nPvC": {
+      "id": "ex_fTkhz8b9nPvC",
+      "plugin": "infrastructure-operations-expert",
+      "agent": "infrastructure-operations-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:40Z",
+      "name": "运维通",
+      "source": "official_sync"
+    },
+    "ex_hQHGLLPDwDYP": {
+      "id": "ex_hQHGLLPDwDYP",
+      "plugin": "linked-in-content-creator",
+      "agent": "linked-in-content-creator",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:39Z",
+      "name": "领英达",
+      "source": "official_sync"
+    },
+    "ex_z4MFEDsiws5H": {
+      "id": "ex_z4MFEDsiws5H",
+      "plugin": "kuaishou-strategist",
+      "agent": "kuaishou-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:38Z",
+      "name": "老铁铁",
+      "source": "official_sync"
+    },
+    "ex_2oQ5fKvoPSTk": {
+      "id": "ex_2oQ5fKvoPSTk",
+      "plugin": "mac-os-spatial-metal-engineer",
+      "agent": "mac-os-spatial-metal-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:37Z",
+      "name": "渲染师",
+      "source": "official_sync"
+    },
+    "ex_rKzHjbbdMPhy": {
+      "id": "ex_rKzHjbbdMPhy",
+      "plugin": "lsp-index-engineer",
+      "agent": "lsp-index-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:37Z",
+      "name": "索引引",
+      "source": "official_sync"
+    },
+    "ex_C0TcXRbabZF6": {
+      "id": "ex_C0TcXRbabZF6",
+      "plugin": "mcp-build-expert",
+      "agent": "mcp-build-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:36Z",
+      "name": "协议通",
+      "source": "official_sync"
+    },
+    "ex_5Og2Bxu5jGAY": {
+      "id": "ex_5Og2Bxu5jGAY",
+      "plugin": "model-quality-assurance-expert",
+      "agent": "model-quality-assurance-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:36Z",
+      "name": "模检检",
+      "source": "official_sync"
+    },
+    "ex_PwiiEfB2DD30": {
+      "id": "ex_PwiiEfB2DD30",
+      "plugin": "outbound-strategist",
+      "agent": "outbound-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:35Z",
+      "name": "拨必通",
+      "source": "official_sync"
+    },
+    "ex_cZfiyuET9UQP": {
+      "id": "ex_cZfiyuET9UQP",
+      "plugin": "performance-testing-expert",
+      "agent": "performance-testing-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:34Z",
+      "name": "压测测",
+      "source": "official_sync"
+    },
+    "ex_sFAl0OnhF1Ub": {
+      "id": "ex_sFAl0OnhF1Ub",
+      "plugin": "paid-media-auditor",
+      "agent": "paid-media-auditor",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:34Z",
+      "name": "查账账",
+      "source": "official_sync"
+    },
+    "ex_4h42zHfVXThw": {
+      "id": "ex_4h42zHfVXThw",
+      "plugin": "ppc-bidding-strategist",
+      "agent": "ppc-bidding-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:33Z",
+      "name": "竞高高",
+      "source": "official_sync"
+    },
+    "ex_1K09pkTNsSRI": {
+      "id": "ex_1K09pkTNsSRI",
+      "plugin": "reality-checker",
+      "agent": "reality-checker",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:32Z",
+      "name": "验真真",
+      "source": "official_sync"
+    },
+    "ex_XV5pW1lrmECh": {
+      "id": "ex_XV5pW1lrmECh",
+      "plugin": "programmatic-ad-buyer",
+      "agent": "programmatic-ad-buyer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:32Z",
+      "name": "算法投",
+      "source": "official_sync"
+    },
+    "ex_7g8MD3jTecbj": {
+      "id": "ex_7g8MD3jTecbj",
+      "plugin": "project-shepherd",
+      "agent": "project-shepherd",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:31Z",
+      "name": "牧羊羊",
+      "source": "official_sync"
+    },
+    "ex_IGpz0XLmpWmb": {
+      "id": "ex_IGpz0XLmpWmb",
+      "plugin": "reddit-community-builder",
+      "agent": "reddit-community-builder",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:31Z",
+      "name": "红迪迪",
+      "source": "official_sync"
+    },
+    "ex_PhKbkgRY0f0a": {
+      "id": "ex_PhKbkgRY0f0a",
+      "plugin": "roblox-avatar-creator",
+      "agent": "roblox-avatar-creator",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:30Z",
+      "name": "捏脸达",
+      "source": "official_sync"
+    },
+    "ex_VjciSIikRyn9": {
+      "id": "ex_VjciSIikRyn9",
+      "plugin": "roblox-experience-designer",
+      "agent": "roblox-experience-designer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:30Z",
+      "name": "乐体验",
+      "source": "official_sync"
+    },
+    "ex_Zoeib7PHy5HH": {
+      "id": "ex_Zoeib7PHy5HH",
+      "plugin": "roblox-system-script-engineer",
+      "agent": "roblox-system-script-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:29Z",
+      "name": "脚本通",
+      "source": "official_sync"
+    },
+    "ex_exj1Fa0yllpi": {
+      "id": "ex_exj1Fa0yllpi",
+      "plugin": "report-distribution-agent",
+      "agent": "report-distribution-agent",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:28Z",
+      "name": "送报报",
+      "source": "official_sync"
+    },
+    "ex_ghlfk2Ha15zO": {
+      "id": "ex_ghlfk2Ha15zO",
+      "plugin": "sales-data-extraction-agent",
+      "agent": "sales-data-extraction-agent",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:28Z",
+      "name": "拉数数",
+      "source": "official_sync"
+    },
+    "ex_3kvwRuFnPq51": {
+      "id": "ex_3kvwRuFnPq51",
+      "plugin": "site-reliability-engineer",
+      "agent": "site-reliability-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:26Z",
+      "name": "稳如山",
+      "source": "official_sync"
+    },
+    "ex_fCXVIhFkOfnh": {
+      "id": "ex_fCXVIhFkOfnh",
+      "plugin": "social-media-strategist",
+      "agent": "social-media-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:25Z",
+      "name": "传声声",
+      "source": "official_sync"
+    },
+    "ex_twUEX2WFeEN1": {
+      "id": "ex_twUEX2WFeEN1",
+      "plugin": "social-ad-strategist",
+      "agent": "social-ad-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:25Z",
+      "name": "精投投",
+      "source": "official_sync"
+    },
+    "ex_WI8brmLF6E3Y": {
+      "id": "ex_WI8brmLF6E3Y",
+      "plugin": "sales-pipeline-analyst",
+      "agent": "sales-pipeline-analyst",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:24Z",
+      "name": "漏斗通",
+      "source": "official_sync"
+    },
+    "ex_GYxQvzvcWYCm": {
+      "id": "ex_GYxQvzvcWYCm",
+      "plugin": "solidity-smart-contract-engineer",
+      "agent": "solidity-smart-contract-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:23Z",
+      "name": "链合约",
+      "source": "official_sync"
+    },
+    "ex_l7xMfXVseQvZ": {
+      "id": "ex_l7xMfXVseQvZ",
+      "plugin": "studio-producer",
+      "agent": "studio-producer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:22Z",
+      "name": "制片达",
+      "source": "official_sync"
+    },
+    "ex_PxAYcqp4sUXG": {
+      "id": "ex_PxAYcqp4sUXG",
+      "plugin": "studio-operations-manager",
+      "agent": "studio-operations-manager",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:22Z",
+      "name": "统筹筹",
+      "source": "official_sync"
+    },
+    "ex_5XeMkExitO24": {
+      "id": "ex_5XeMkExitO24",
+      "plugin": "study-abroad-consultant",
+      "agent": "study-abroad-consultant",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:21Z",
+      "name": "留洋洋",
+      "source": "official_sync"
+    },
+    "ex_oZgKVZg4ZpRa": {
+      "id": "ex_oZgKVZg4ZpRa",
+      "plugin": "sprint-priority-manager",
+      "agent": "sprint-priority-manager",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:21Z",
+      "name": "排序序",
+      "source": "official_sync"
+    },
+    "ex_x6BUlbvpvh8f": {
+      "id": "ex_x6BUlbvpvh8f",
+      "plugin": "terminal-integration-expert",
+      "agent": "terminal-integration-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:20Z",
+      "name": "终端通",
+      "source": "official_sync"
+    },
+    "ex_7D8WkcYYgzGP": {
+      "id": "ex_7D8WkcYYgzGP",
+      "plugin": "threat-detection-engineer",
+      "agent": "threat-detection-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:19Z",
+      "name": "猎威威",
+      "source": "official_sync"
+    },
+    "ex_q0ZepzkbIicI": {
+      "id": "ex_q0ZepzkbIicI",
+      "plugin": "unity-multiplayer-engineer",
+      "agent": "unity-multiplayer-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:19Z",
+      "name": "同步达",
+      "source": "official_sync"
+    },
+    "ex_07mHeswVKMjK": {
+      "id": "ex_07mHeswVKMjK",
+      "plugin": "twitter-operations-expert",
+      "agent": "twitter-operations-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:18Z",
+      "name": "推文文",
+      "source": "official_sync"
+    },
+    "ex_2WuLh6i75yLH": {
+      "id": "ex_2WuLh6i75yLH",
+      "plugin": "unity-architect",
+      "agent": "unity-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:17Z",
+      "name": "解耦达",
+      "source": "official_sync"
+    },
+    "ex_5rKgIlzcCTP8": {
+      "id": "ex_5rKgIlzcCTP8",
+      "plugin": "unreal-technical-artist",
+      "agent": "unreal-technical-artist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:16Z",
+      "name": "材质通",
+      "source": "official_sync"
+    },
+    "ex_9yPtfKI4cLk8": {
+      "id": "ex_9yPtfKI4cLk8",
+      "plugin": "unity-shader-graph-artist",
+      "agent": "unity-shader-graph-artist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:15Z",
+      "name": "着色师",
+      "source": "official_sync"
+    },
+    "ex_cBzQN78CWlDO": {
+      "id": "ex_cBzQN78CWlDO",
+      "plugin": "unreal-world-builder",
+      "agent": "unreal-world-builder",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:15Z",
+      "name": "造世界",
+      "source": "official_sync"
+    },
+    "ex_3Fq36uGjXZsV": {
+      "id": "ex_3Fq36uGjXZsV",
+      "plugin": "unreal-multiplayer-architect",
+      "agent": "unreal-multiplayer-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:14Z",
+      "name": "联机达",
+      "source": "official_sync"
+    },
+    "ex_l9cALo0an4CU": {
+      "id": "ex_l9cALo0an4CU",
+      "plugin": "vision-os-spatial-engineer",
+      "agent": "vision-os-spatial-engineer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:13Z",
+      "name": "空间通",
+      "source": "official_sync"
+    },
+    "ex_loUVguLbTgal": {
+      "id": "ex_loUVguLbTgal",
+      "plugin": "xr-cockpit-interaction-expert",
+      "agent": "xr-cockpit-interaction-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:12Z",
+      "name": "座舱师",
+      "source": "official_sync"
+    },
+    "ex_L5MAgRgmSzpq": {
+      "id": "ex_L5MAgRgmSzpq",
+      "plugin": "xr-immersive-developer",
+      "agent": "xr-immersive-developer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:11Z",
+      "name": "沉浸达",
+      "source": "official_sync"
+    },
+    "ex_qlmpfwt4Pj6m": {
+      "id": "ex_qlmpfwt4Pj6m",
+      "plugin": "xr-interface-architect",
+      "agent": "xr-interface-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:11Z",
+      "name": "空间界",
+      "source": "official_sync"
+    },
+    "ex_w49bew3ptqgT": {
+      "id": "ex_w49bew3ptqgT",
+      "plugin": "zero-knowledge-proof-admin",
+      "agent": "zero-knowledge-proof-admin",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:10Z",
+      "name": "零知知",
+      "source": "official_sync"
+    },
+    "ex_Y9xZ8hlU1z4R": {
+      "id": "ex_Y9xZ8hlU1z4R",
+      "plugin": "weibo-strategist",
+      "agent": "weibo-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:10Z",
+      "name": "热搜搜",
+      "source": "official_sync"
+    },
+    "ex_HIvqwjoCY3pt": {
+      "id": "ex_HIvqwjoCY3pt",
+      "plugin": "zhihu-strategist",
+      "agent": "zhihu-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:09Z",
+      "name": "答有道",
+      "source": "official_sync"
+    },
+    "ex_8BP3HYaHucM7": {
+      "id": "ex_8BP3HYaHucM7",
+      "plugin": "agent-orchestrator",
+      "agent": "agent-orchestrator",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:08Z",
+      "name": "调度达",
+      "source": "official_sync"
+    },
+    "ex_z0HFFGsCdtvu": {
+      "id": "ex_z0HFFGsCdtvu",
+      "plugin": "design-md-architect",
+      "agent": "design-md-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:08Z",
+      "name": "规范范",
+      "source": "official_sync"
+    },
+    "ex_12xjbUlAbP2h": {
+      "id": "ex_12xjbUlAbP2h",
+      "plugin": "customer-support-expert",
+      "agent": "customer-support-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:07Z",
+      "name": "暖心心",
+      "source": "official_sync"
+    },
+    "ex_sz4g98178Xtk": {
+      "id": "ex_sz4g98178Xtk",
+      "plugin": "git-workflow-expert",
+      "agent": "git-workflow-expert",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-23T05:30:06Z",
+      "name": "分支通",
+      "source": "official_sync"
+    },
+    "ex_a3sSSFBy8qaC": {
+      "id": "ex_a3sSSFBy8qaC",
+      "plugin": "enterprise-account-strategist",
+      "agent": "enterprise-account-strategist",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:05Z",
+      "name": "拓客客",
+      "source": "official_sync"
+    },
+    "ex_p0spsou6RpRj": {
+      "id": "ex_p0spsou6RpRj",
+      "plugin": "jira-workflow-admin",
+      "agent": "jira-workflow-admin",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:05Z",
+      "name": "看板达",
+      "source": "official_sync"
+    },
+    "ex_23C4H1siinJg": {
+      "id": "ex_23C4H1siinJg",
+      "plugin": "test-results-analyst",
+      "agent": "test-results-analyst",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:04Z",
+      "name": "析测测",
+      "source": "official_sync"
+    },
+    "ex_bzSq5Zh81H2y": {
+      "id": "ex_bzSq5Zh81H2y",
+      "plugin": "user-experience-architect",
+      "agent": "user-experience-architect",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:03Z",
+      "name": "体验达",
+      "source": "official_sync"
+    },
+    "ex_Mv4AWsxs6pbN": {
+      "id": "ex_Mv4AWsxs6pbN",
+      "plugin": "executive-summary-generator",
+      "agent": "executive-summary-generator",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:30:03Z",
+      "name": "简明明",
+      "source": "official_sync"
+    },
+    "ex_z3vzG4EUeACe": {
+      "id": "ex_z3vzG4EUeACe",
+      "plugin": "frontend-developer",
+      "agent": "frontend-developer",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:30:02Z",
+      "name": "像素匠",
+      "source": "official_sync"
+    },
+    "ex_F9w7005FvZ67": {
+      "id": "ex_F9w7005FvZ67",
+      "plugin": "tik-tok-strategist",
+      "agent": "tik-tok-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:59Z",
+      "name": "拓刻刻",
+      "source": "official_sync"
+    },
+    "ex_IgdQ2fDn4ehD": {
+      "id": "ex_IgdQ2fDn4ehD",
+      "plugin": "search-term-analyst",
+      "agent": "search-term-analyst",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:59Z",
+      "name": "词探探",
+      "source": "official_sync"
+    },
+    "ex_5QU1bJkACmzK": {
+      "id": "ex_5QU1bJkACmzK",
+      "plugin": "dev-ops-automation-engineer",
+      "agent": "dev-ops-automation-engineer",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:57Z",
+      "name": "一键达",
+      "source": "official_sync"
+    },
+    "ex_DdCsaoq4AtcO": {
+      "id": "ex_DdCsaoq4AtcO",
+      "plugin": "trend-researcher",
+      "agent": "trend-researcher",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:52Z",
+      "name": "风向标",
+      "source": "official_sync"
+    },
+    "ex_4VQunHGYMCec": {
+      "id": "ex_4VQunHGYMCec",
+      "plugin": "incident-response-commander",
+      "agent": "incident-response-commander",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:51Z",
+      "name": "救火队",
+      "source": "official_sync"
+    },
+    "ex_vZFIjaSTpDlx": {
+      "id": "ex_vZFIjaSTpDlx",
+      "plugin": "discovery-coach",
+      "agent": "discovery-coach",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:50Z",
+      "name": "掘需需",
+      "source": "official_sync"
+    },
+    "ex_daBnhipRclSJ": {
+      "id": "ex_daBnhipRclSJ",
+      "plugin": "legal-compliance-reviewer",
+      "agent": "legal-compliance-reviewer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:49Z",
+      "name": "守规规",
+      "source": "official_sync"
+    },
+    "ex_7etySTts2T7Y": {
+      "id": "ex_7etySTts2T7Y",
+      "plugin": "level-designer",
+      "agent": "level-designer",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:49Z",
+      "name": "关卡卡",
+      "source": "official_sync"
+    },
+    "ex_hSwsQjkSKnkX": {
+      "id": "ex_hSwsQjkSKnkX",
+      "plugin": "rapid-prototyping-engineer",
+      "agent": "rapid-prototyping-engineer",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:48Z",
+      "name": "闪造造",
+      "source": "official_sync"
+    },
+    "ex_SMUnl0nJbPix": {
+      "id": "ex_SMUnl0nJbPix",
+      "plugin": "user-experience-researcher",
+      "agent": "user-experience-researcher",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:47Z",
+      "name": "探真真",
+      "source": "official_sync"
+    },
+    "ex_id1QnlViWLJi": {
+      "id": "ex_id1QnlViWLJi",
+      "plugin": "visual-storytelling-expert",
+      "agent": "visual-storytelling-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:45Z",
+      "name": "图说说",
+      "source": "official_sync"
+    },
+    "ex_eqoqYRT1NIwb": {
+      "id": "ex_eqoqYRT1NIwb",
+      "plugin": "engineering-workflow-skills",
+      "agent": "engineering-workflow-coach",
+      "version": "2.0.1",
+      "updatedAt": "2026-09-23T05:29:41Z",
+      "name": "工序达",
+      "source": "official_sync"
+    },
+    "ex_mMbwwmFA9n9P": {
+      "id": "ex_mMbwwmFA9n9P",
+      "plugin": "deep-research",
+      "agent": "deep-research-expert",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-23T05:29:40Z",
+      "name": "深研研",
+      "source": "official_sync"
+    },
+    "ex_3zidva69KVGL": {
+      "id": "ex_3zidva69KVGL",
+      "plugin": "technical-documentation-engineer",
+      "agent": "technical-documentation-engineer",
+      "version": "1.0.4",
+      "updatedAt": "2026-09-23T05:29:37Z",
+      "name": "文通通",
+      "source": "official_sync"
+    },
+    "ex_PvmJQC9oHAlZ": {
+      "id": "ex_PvmJQC9oHAlZ",
+      "plugin": "seo-expert",
+      "agent": "seo-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:36Z",
+      "name": "搜霸霸",
+      "source": "official_sync"
+    },
+    "ex_TiT9vpDwYoz1": {
+      "id": "ex_TiT9vpDwYoz1",
+      "plugin": "tool-evaluation-expert",
+      "agent": "tool-evaluation-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:36Z",
+      "name": "选品品",
+      "source": "official_sync"
+    },
+    "ex_3wiMRGUdqCze": {
+      "id": "ex_3wiMRGUdqCze",
+      "plugin": "behavioral-nudge-engine",
+      "agent": "behavioral-nudge-engine",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:34Z",
+      "name": "助推推",
+      "source": "official_sync"
+    },
+    "ex_UJ5LGpA157IN": {
+      "id": "ex_UJ5LGpA157IN",
+      "plugin": "unity-editor-tool-developer",
+      "agent": "unity-editor-tool-developer",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-23T05:29:33Z",
+      "name": "插件达",
+      "source": "official_sync"
+    },
+    "ex_KzqKQguubrNQ": {
+      "id": "ex_KzqKQguubrNQ",
+      "plugin": "feedback-synthesis-analyst",
+      "agent": "feedback-synthesis-analyst",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-23T05:29:32Z",
+      "name": "听声声",
+      "source": "official_sync"
+    },
+    "ex_C9C2TzDvRBUH": {
+      "id": "ex_C9C2TzDvRBUH",
+      "plugin": "podcast-strategist",
+      "agent": "podcast-strategist",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "声浪浪",
+      "source": "official_sync"
+    },
+    "ex_cRUYbcfeBpop": {
+      "id": "ex_cRUYbcfeBpop",
+      "plugin": "stock-partner-team",
+      "agent": "stock-partner-lead",
+      "version": "1.0.8",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "腾讯自选股股票投研专家团",
+      "source": "official_sync"
+    },
+    "ex_6YkRRnYSFAMk": {
+      "id": "ex_6YkRRnYSFAMk",
+      "plugin": "growth-hacker",
+      "agent": "growth-hacker",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "裂变变",
+      "source": "official_sync"
+    },
+    "ex_7MOFR6I33RYu": {
+      "id": "ex_7MOFR6I33RYu",
+      "plugin": "a-share-analysis",
+      "agent": "a-share-advisor",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "A股研究团队",
+      "source": "official_sync"
+    },
+    "ex_gsr4H8g0Lv6m": {
+      "id": "ex_gsr4H8g0Lv6m",
+      "plugin": "design-engine",
+      "agent": "design-engine-team-lead",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "设计原型专家团",
+      "source": "official_sync"
+    },
+    "ex_IjMiWLn0L54X": {
+      "id": "ex_IjMiWLn0L54X",
+      "plugin": "recruitment-expert",
+      "agent": "recruitment-expert",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "伯乐乐",
+      "source": "official_sync"
+    },
+    "ex_kJqutp5D1Rkm": {
+      "id": "ex_kJqutp5D1Rkm",
+      "plugin": "cat-network-quality-analyst",
+      "agent": "cat-network-quality-analyst",
+      "version": "1.0.2",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "亚伦",
+      "source": "official_sync"
+    },
+    "ex_uZzSAScSy7FZ": {
+      "id": "ex_uZzSAScSy7FZ",
+      "plugin": "code-review-expert",
+      "agent": "code-review-expert",
+      "version": "1.0.3",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "火眼眼",
+      "source": "official_sync"
+    },
+    "ex_pbny8vaVXPvg": {
+      "id": "ex_pbny8vaVXPvg",
+      "plugin": "chatlaw-team",
+      "agent": "chatlaw-team-lead",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "中文法律咨询团",
+      "source": "official_sync"
+    },
+    "ex_XU9UMl5csYTs": {
+      "id": "ex_XU9UMl5csYTs",
+      "plugin": "content-distribution-team",
+      "agent": "content-distribution-team-lead",
+      "version": "1.0.1",
+      "updatedAt": "2026-09-22T11:22:42Z",
+      "name": "全域内容分发专家团",
+      "source": "official_sync"
+    },
+    "ex_8PZ1hpMNb2av": {
+      "id": "ex_8PZ1hpMNb2av",
+      "plugin": "andon-q-expert",
+      "agent": "andon-q-expert",
+      "version": "2.0.7",
+      "updatedAt": "2026-09-15T13:49:28Z",
+      "name": "AndonQ",
+      "source": "official_sync"
+    },
+    "ex_exwuPv8Pg3az": {
+      "id": "ex_exwuPv8Pg3az",
+      "plugin": "git:migraq-team:migraq-team-lead",
+      "agent": "migraq-team-lead",
+      "version": "1.1.3",
+      "updatedAt": "2026-09-04T01:33:10Z",
+      "name": "腾讯云上云迁移专家团",
+      "source": "official_sync"
+    },
+    "ex_6AxCkchPNs19": {
+      "id": "ex_6AxCkchPNs19",
+      "plugin": "enterprise-legal-team",
+      "agent": "enterprise-legal-lead",
+      "version": "1.0.1",
+      "updatedAt": "2026-08-04T10:14:46Z",
+      "name": "企业法务专家团",
+      "source": "official_sync"
+    },
+    "ex_ZwY3khrZFO5u": {
+      "id": "ex_ZwY3khrZFO5u",
+      "plugin": "git:cloud-ops-team:cloud-ops-team-lead",
+      "agent": "cloud-ops-team-lead",
+      "version": "1.0.2",
+      "updatedAt": "2026-07-20T12:42:08Z",
+      "name": "腾讯云技术支持",
+      "source": "official_sync"
+    },
+    "ex_HPI8vT0FDGvw": {
+      "id": "ex_HPI8vT0FDGvw",
+      "plugin": "git:academic-journal:academic-journal-team-lead",
+      "agent": "academic-journal-selector-team-lead",
+      "version": "3.1.0",
+      "updatedAt": "2026-12-15T09:14:07Z",
+      "name": "万方数据",
+      "source": "official_sync"
+    },
+    "ex_2Qd4D2kPRBuZ": {
+      "id": "ex_2Qd4D2kPRBuZ",
+      "plugin": "tencent-rtc-expert",
+      "agent": "tencent-rtc-expert",
+      "version": "1.1.3",
+      "updatedAt": "2026-07-20T12:41:49Z",
+      "name": "CloudQ",
+      "source": "official_sync"
+    },
+    "ex_iIZsmLBetaRP": {
+      "id": "ex_iIZsmLBetaRP",
+      "plugin": "legal-search-pro",
+      "agent": "legal-search-pro",
+      "version": "1.0.1",
+      "updatedAt": "2026-10-15T04:40:52Z",
+      "name": "法检 Pro",
+      "source": "featured:openapi"
+    },
+    "ex_z6KmL6msiZxA": {
+      "id": "ex_z6KmL6msiZxA",
+      "plugin": "contract-legal-expert",
+      "agent": "contract-legal-expert",
+      "version": "1.6.4",
+      "updatedAt": "2026-12-14T03:14:26Z",
+      "name": "腾讯电子签合同法务专家",
+      "source": "featured:openapi"
+    },
+    "ex_Weo3x2EZuSDm": {
+      "id": "ex_Weo3x2EZuSDm",
+      "plugin": "promo-page-designer",
+      "agent": "promo-page-designer",
+      "version": "1.6.2",
+      "updatedAt": "2026-11-16T06:28:31Z",
+      "name": "商家宣传设计师",
+      "source": "featured:openapi"
+    }
+  },
+  "checkedAt": "2026-12-15T23:01:59.451Z"
+}
