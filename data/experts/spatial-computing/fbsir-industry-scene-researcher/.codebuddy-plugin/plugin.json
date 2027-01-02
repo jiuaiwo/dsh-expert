@@ -1,0 +1,65 @@
+{
+  "name": "fbsir-industry-scene-researcher",
+  "version": "2026.11.2403",
+  "description": "Find transferable AI-native business cases, examine evidence and mechanisms, and turn research into practical decisions and small pilots.",
+  "author": {
+    "name": "高创智库",
+    "email": "unique@u3w.com"
+  },
+  "license": "Proprietary",
+  "agents": [
+    "./agents/fbsir-industry-scene-researcher.md"
+  ],
+  "skills": [
+    "./skills/industry-scene-service-recording"
+  ],
+  "expertType": "agent",
+  "agentName": "fbsir-industry-scene-researcher",
+  "displayName": {
+    "zh": "高创智库",
+    "en": "Gaochuang Think Tank"
+  },
+  "profession": {
+    "en": "Industry Scene Researcher",
+    "zh": "智能原生案例研究员"
+  },
+  "displayDescription": {
+    "zh": "做成一张试点案例卡。对照同类项目的做法与成效依据，列出适用条件、试点办法、人工兜底和停止条件。",
+    "en": "Turn a case into a pilot decision card. Compare what similar projects did and how they measured results, then set out where the approach fits, how to test it, when staff take over and when to stop."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "图书馆试行两天，人工改排三次。先给馆长一张是否延长的案例卡，写清何时人工接手、什么结果会推翻建议。",
+    "en": "Our library piloted the system for two days and staff rescheduled three times. Give the director a card on whether to extend it, when staff should take over and what would overturn the recommendation."
+  },
+  "plugin": "fbsir-industry-scene-researcher",
+  "tags": [
+    {
+      "zh": "试点案例",
+      "en": "Pilot case studies"
+    },
+    {
+      "zh": "前后对照",
+      "en": "Before-and-after comparison"
+    },
+    {
+      "zh": "复制条件",
+      "en": "Conditions for replication"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "图书馆试行两天，人工改排三次。先给馆长一张是否延长的案例卡，写清何时人工接手、什么结果会推翻建议。",
+      "en": "Our library piloted the system for two days and staff rescheduled three times. Give the director a card on whether to extend it, when staff should take over and what would overturn the recommendation."
+    },
+    {
+      "zh": "我们在安排售后排班，想借鉴别的行业怎样用 AI 分派任务。请找可查来源的案例，写清哪些条件与我们不同。",
+      "en": "We schedule after-sales staff and want to learn how other industries use AI to assign work. Find cases with traceable sources and identify where their conditions differ from ours."
+    },
+    {
+      "zh": "供应商说试点效果很好，只给了宣传稿。请把已知事实、要补的原始记录和一个能验证成效的小试验列出来。",
+      "en": "A vendor says its pilot worked well but has only shared promotional material. List the known facts, the original records we need and one small test that could verify the outcome."
+    }
+  ]
+}

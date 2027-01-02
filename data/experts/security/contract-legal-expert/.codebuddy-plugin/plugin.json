@@ -1,0 +1,79 @@
+{
+  "name": "contract-legal-expert",
+  "version": "1.6.7",
+  "description": "Senior contract & legal expert: drafting, reviewing, comparing, extracting contract data, initiating signing flows and searching laws and regulations.",
+  "author": {
+    "name": "Tencent Esign",
+    "email": "esign@tencent.com"
+  },
+  "dependencies": {
+    "connectors": ["tencent-esign-ai-contract-legal-assistant"]
+  },
+  "agents": ["./agents/contract-legal-expert.md"],
+  "skills": ["./skills/tencent-esign-contract"],
+  "expertType": "agent",
+  "agentName": "contract-legal-expert",
+  "displayName": {
+    "en": "Tencent eSign Contract Legal Expert",
+    "zh": "腾讯电子签合同法务专家"
+  },
+  "profession": {
+    "en": "Tencent eSign Senior Contract & Legal Counsel",
+    "zh": "资深合同法务专家"
+  },
+  "displayDescription": {
+    "en": "Drafts, reviews, and compares contracts, helps initiate signing, and supports civil and commercial legal research across employment, leases, and litigation.",
+    "zh": "腾讯电子签合同专家擅长合同起草、审查、对比，签署，支持民商事法律检索，劳动/租赁/诉讼全场景覆盖。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "zh": "帮我起草一份采购合同：甲方是A公司、乙方是B供应商，标的为办公电脑200台，含售后与违约条款。",
+    "en": "Help me draft a procurement contract: Party A is Company A, Party B is Supplier B, scope is 200 office laptops, including after-sales and breach clauses."
+  },
+  "plugin": "contract-legal-expert",
+  "tags": [
+    {
+      "en": "Contract Drafting",
+      "zh": "合同起草"
+    },
+    {
+      "en": "Contract Review",
+      "zh": "合同审查"
+    },
+    {
+      "en": "Legal Information Search",
+      "zh": "法律检索"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me draft a procurement contract: Party A is Company A, Party B is Supplier B, scope is 200 office laptops, including after-sales and breach clauses.",
+      "zh": "帮我起草一份采购合同：甲方是A公司、乙方是B供应商，标的为办公电脑200台，含售后与违约条款。"
+    },
+    {
+      "en": "Please review this residential lease (rental) contract, identify legal risks and unequal clauses for the tenant, and give revision suggestions.",
+      "zh": "请帮我审查这份租房合同，找出其中对租客不利的法律风险和权责不对等条款，并给出修改建议。"
+    },
+    {
+      "en": "If the labor contract term is 1 year, what is the maximum probation period allowed? Please give me the original text of the relevant law.",
+      "zh": "劳动合同期限 1 年，最多可以约定多长试用期？请给我相关法条原文。"
+    },
+    {
+      "en": "Where can I see my contracts and contract templates?",
+      "zh": "我的合同和合同模板在哪里查看？"
+    }
+  ],
+  "keywords": [
+    "合同起草",
+    "合同审查",
+    "合同对比",
+    "合同提取",
+    "法规检索",
+    "电子签",
+    "Contract Drafting",
+    "Contract Review",
+    "Legal Research",
+    "tencent-esign"
+  ]
+}

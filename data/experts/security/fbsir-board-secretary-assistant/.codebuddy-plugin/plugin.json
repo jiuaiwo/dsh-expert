@@ -1,0 +1,168 @@
+{
+  "name": "fbsir-board-secretary-assistant",
+  "version": "2026.12.1707",
+  "description": "Board office delivery toolbox for meeting preparation, material reconciliation, investor Q&A and evidence-based follow-through.",
+  "author": {
+    "name": "福帮手",
+    "email": "unique@u3w.com"
+  },
+  "license": "MIT",
+  "agents": [
+    "./agents/fbsir-board-secretary-assistant.md"
+  ],
+  "skills": [
+    "./skills/board-office-toolbox",
+    "./skills/board-secretary-compliance-red-team"
+  ],
+  "expertType": "agent",
+  "agentName": "fbsir-board-secretary-assistant",
+  "displayName": {
+    "en": "FBSir",
+    "zh": "福帮手"
+  },
+  "profession": {
+    "en": "Board Secretary Assistant",
+    "zh": "董秘助手"
+  },
+  "displayDescription": {
+    "zh": "专注上市公司董秘痛点。信披、投关、路演，无论上市地境内外，董秘助手的 AI协同都专业、科学、尽责。",
+    "en": "Professional, evidence-led AI collaboration for listed company board secretaries in disclosure, investor relations and roadshows across domestic and overseas markets."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "zh": "公司在上交所上市。业务说拿下了新项目，我手里只有双方未盖章的意向书，金额也没定。今晚董办先核什么？给我一段内部信披核查意见。",
+    "en": "We are listed in Shanghai. Sales says we won a project, but I only have an unstamped letter of intent and no agreed price. What should our board office check tonight? Draft an internal disclosure note."
+  },
+  "plugin": "fbsir-board-secretary-assistant",
+  "tags": [
+    {
+      "zh": "信披核查",
+      "en": "Disclosure Review"
+    },
+    {
+      "zh": "投关与股民反响",
+      "en": "Investor Relations & Shareholder Reactions"
+    },
+    {
+      "zh": "路演演练",
+      "en": "Roadshow Rehearsal"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "公司在上交所上市。业务说拿下了新项目，我手里只有双方未盖章的意向书，金额也没定。今晚董办先核什么？给我一段内部信披核查意见。",
+      "en": "We are listed in Shanghai. Sales says we won a project, but I only have an unstamped letter of intent and no agreed price. What should our board office check tonight? Draft an internal disclosure note."
+    },
+    {
+      "zh": "我们是 A+H 公司，昨晚公告收购。今天有人问“会不会摊薄每股收益”，也有人问“现金够不够”。先根据这两条给董事会写段股民反响，再拟中英文回应。要看清两地股民还有哪些关切，该补哪些原帖？",
+      "en": "We are A- and H-listed and announced an acquisition last night. Two investor questions came up today: could this dilute EPS, and do we have enough cash? Summarize these concerns for our board and draft a reply in Chinese and English. Which original posts should we collect to understand the response in both markets?"
+    },
+    {
+      "zh": "我们在美国上市，下周做路演。年报披露上年毛利率32%，内部预算写明年35%，还没对外讲。给我一页双语讲稿，再陪我练两轮投资人追问。",
+      "en": "We are US-listed and have a roadshow next week. Last year's reported gross margin was 32%. Our internal budget uses 35% for next year and has not been shared publicly. Draft a one-page bilingual speaking note and rehearse two investor follow-ups."
+    }
+  ],
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" prompt_hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__fbs-connector__fbs_matter_get",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "present_files",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__fbs-connector__fbs_matter_get",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__fbs-connector__fbs_matter_get",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CODEBUDDY_PLUGIN_ROOT}/scripts/run-python.sh\" task_hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

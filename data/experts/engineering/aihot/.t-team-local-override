@@ -1,0 +1,4 @@
+{
+  "reason": "AIHOT Skill 已在本仓升级到上游 2.0.0（https://aihot.news/api/v1/agent/*）；WorkBuddy 包内副本仍是 1.0.0 旧域名。重新同步会删目录重导并覆盖本地修复，请先人工合并上游新版再移除本标记。",
+  "updatedAt": "2027-01-02"
+}
